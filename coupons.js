@@ -24,7 +24,7 @@ const COUPONS=[
 {id:"rastro",ic:"🧺",cat:"Madrid Quest",title:"El Rastro Flea Market",tag:"A thrift budget. Find the weirdest thing.",desc:"A Sunday at El Rastro with a small budget. We each look for the best find and the weirdest object, then vote.",valid:"Valid in Madrid · on a Sunday",opts:["This Sunday","A holiday Sunday","Surprise me"]},
 {id:"art",ic:"🖼️",cat:"Big Gift",title:"Your Art, Printed for Real",tag:"A framed print and custom stickers.",desc:"A high quality framed print and a set of stickers made from your own drawings. You choose the pieces and I take care of the printing.",reveal:"scratch",opts:["Pick the pieces together","I'll send you my favorites","Surprise me with my best"]},
 {id:"double",ic:"✨",cat:"Power-up",title:"Double Any Coupon",tag:"Two for the price of one.",desc:"Use this with any other coupon and it happens twice. Just tell me which one in the note.",opts:[],reveal:"stamp",note:"Which coupon do you want doubled?"},
-{id:"birthday",ic:"🎁",cat:"Top Secret",title:"???",tag:"Not a word.",desc:"Keep the day free. Everything else is a secret.",valid:"Valid only on Jan 19, 2027",lockUntil:"2027-01-19",opts:[],reveal:"scratch"}
+{id:"birthday",ic:"🎁",cat:"Top Secret",title:"???",tag:"Not a word.",desc:"Keep the day free. Everything else is a secret.",valid:"Valid only on Jan 29, 2027",lockUntil:"2027-01-29",opts:[],reveal:"scratch"}
 ];
 COUPONS.forEach((c,i)=>{c.n=i+1;c.valid=c.valid||"Valid any time";if(c.opts===undefined)c.opts=W;});
 const TOTAL=COUPONS.filter(c=>!c.final).length;
